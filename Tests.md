@@ -14,7 +14,7 @@ test_hit_makes_barrier_shorter() This checks that each hit shrinks the barrier.
 
 test_other_barrier_untouched() This checks that the damage done to one barrier has no effect with the other barriers.
 
-test_bullets_from_top() This one only asks whether the bullet coming from the top is making contact with the barrier or is being detected by it, it does not shrink it
+test_bullets_connect() This one only asks whether the bullet coming from the top is making contact with the barrier or is being detected by it, it does not shrink it
 
 test_bullets_from_bottom() This checks if the bullet from below is damaging the barrier and also shrinking it.
 
