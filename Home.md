@@ -1,7 +1,7 @@
 Welcome to the COM4008-Space-Invaders wiki!
 
 # Who did what?
-I chose the barriers requirement. I made a barrier class, I tested them and eventually got them on screen shrinking and also connecting with the bullets. My partner is doing the invaders.
+I chose the barriers requirement. I made a barrier class, I tested them and eventually got them on screen shrinking and also connecting with the bullets. My partner is doing the invaders but we have yet to link our codes.
 
 # Work logs
 24 Nov
