@@ -1,4 +1,4 @@
-I am working alone on COM4008 CW1.
+COM4008 CW1.
 I chose the Space Invaders game in Python (PyGame).
 
 ## My requirement
